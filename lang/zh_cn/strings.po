@@ -316,7 +316,7 @@ msgstr "应用商店"
 
 #: script/engine.js:411
 msgid "bring the room with you."
-msgstr "您确定吗？"
+msgstr "把小黑屋随身带走。"
 
 #: script/engine.js:414
 msgid "ios"
@@ -324,7 +324,7 @@ msgstr "iOS"
 
 #: script/engine.js:421
 msgid "android"
-msgstr "android"
+msgstr "安卓"
 
 #: script/engine.js:428 script/engine.js:473
 msgid "close"
@@ -340,19 +340,19 @@ msgstr "分享给你的好友。"
 
 #: script/engine.js:445
 msgid "facebook"
-msgstr "facebook"
+msgstr "Facebook"
 
 #: script/engine.js:452
 msgid "google+"
-msgstr "google+"
+msgstr "Google+"
 
 #: script/engine.js:459
 msgid "twitter"
-msgstr "twitter"
+msgstr "Twitter"
 
 #: script/engine.js:466
 msgid "reddit"
-msgstr "reddit"
+msgstr "Reddit"
 
 #: script/engine.js:507 script/engine.js:511
 msgid "lights on."
@@ -838,7 +838,7 @@ msgstr "生命"
 
 #: script/path.js:165
 msgid "use with rifle"
-msgstr "步枪"
+msgstr "配合步枪使用"
 
 #: script/path.js:169
 msgid "use with laser rifle"
@@ -1340,7 +1340,7 @@ msgstr "iOS"
 
 #: script/space.js:469
 msgid "android."
-msgstr "android"
+msgstr "安卓"
 
 #: script/world.js:46
 msgid "punch"
@@ -3335,3 +3335,1015 @@ msgstr "这里留存着前代人的所有劳动果实"
 #: script/events/setpieces.js:3559
 msgid "ripe for the picking."
 msgstr "是时候采摘它们了"
+
+#: script/engine.js:147
+msgid "sound on."
+msgstr "开启声音"
+
+#: script/engine.js:828
+msgid "sound off."
+msgstr "关闭声音"
+
+#: script/engine.js:872
+msgid "Sound Available!"
+msgstr "有声音了！"
+
+#: script/engine.js:876
+msgid "ears flooded with new sensations."
+msgstr "新奇的声音涌入耳中。"
+
+#: script/engine.js:877
+msgid "perhaps silence is safer?"
+msgstr "也许保持安静更安全？"
+
+#: script/engine.js:881
+msgid "enable audio"
+msgstr "开启声音"
+
+#: script/engine.js:886
+msgid "disable audio"
+msgstr "保持静音"
+
+#: script/events/encounters.js:118
+msgid "A Two-Headed Creature"
+msgstr "双头怪物"
+
+#: script/events/encounters.js:126
+msgid "two-headed creature"
+msgstr "双头怪物"
+
+#: script/events/encounters.js:127
+msgid "the two creatures are dead"
+msgstr "双头怪物倒下了"
+
+#: script/events/encounters.js:150
+msgid "a two-headed creature appears, the smaller head trembling"
+msgstr "一只双头怪物出现了，较小的那颗头在发抖"
+
+#: script/events/executioner.js:5
+msgid "tripped a motion sensor."
+msgstr "触发了一个运动传感器。"
+
+#: script/events/executioner.js:7
+msgid "mechanical guard"
+msgstr "机械守卫"
+
+#: script/events/executioner.js:34
+msgid "a mobile defence platform trundles around the corner."
+msgstr "一台移动防御平台从拐角处缓缓驶来。"
+
+#: script/events/executioner.js:36
+msgid "mechanical quadruped"
+msgstr "机械四足兽"
+
+#: script/events/executioner.js:58
+msgid "a medical drone wheels out of control."
+msgstr "一架医疗无人机失控了，横冲直撞。"
+
+#: script/events/executioner.js:60
+msgid "broken medic"
+msgstr "故障医疗机"
+
+#: script/events/executioner.js:88
+msgid "one of the defence turrets still works."
+msgstr "有一座防御炮塔还在运转。"
+
+#: script/events/executioner.js:90
+msgid "defence turret"
+msgstr "防御炮塔"
+
+#: script/events/executioner.js:119
+msgid "A Ravaged Battleship"
+msgstr "残破战舰"
+
+#: script/events/executioner.js:123
+msgid "the remains of a huge ship are embedded in the earth."
+msgstr "一艘巨舰的残骸嵌在大地里。"
+
+#: script/events/executioner.js:125
+msgid "the remains of a massive battleship lie here, like a silent sealed city."
+msgstr "一艘庞大战舰的残骸横卧在此，像一座寂静的封闭之城。"
+
+#: script/events/executioner.js:126
+msgid "it lists to the side in a deep crevasse, cut when it fell from the sky."
+msgstr "它侧倾在一道深深的裂谷中，那是它从天而降时砸出来的。"
+
+#: script/events/executioner.js:127
+msgid "the hatches are all sealed, but the hull is blown out just above the dirt, providing an entrance."
+msgstr "舱门全都封死了，但贴近地面的船身被炸开了一个口子，正好可以进去。"
+
+#: script/events/executioner.js:143
+msgid "the interior of the ship is cold and dark. what little light there is only accentuates its harsh angles."
+msgstr "舰内又冷又暗。仅有的一点光线，只让那些冷硬的棱角显得更加突兀。"
+
+#: script/events/executioner.js:144
+msgid "the walls hum faintly."
+msgstr "墙壁发出微弱的嗡鸣。"
+
+#: script/events/executioner.js:159
+msgid "thick, sticky webbing covers the walls of the corridor."
+msgstr "走廊的墙壁上覆盖着厚厚的、黏糊糊的蛛网。"
+
+#: script/events/executioner.js:160
+msgid "deeper into the ship, the darkness seems almost to writhe."
+msgstr "越往舰船深处，黑暗仿佛在蠕动。"
+
+#: script/events/executioner.js:161
+msgid "a small knapsack hangs from a cluster of webs, a few feet from the floor."
+msgstr "一个小背包挂在一团蛛网上，离地面不远。"
+
+#: script/events/executioner.js:192
+msgid "a huge arthropod lunges from the shadows, its mandibles thrashing."
+msgstr "一只巨大的节肢动物从阴影中扑出，口器疯狂开合。"
+
+#: script/events/executioner.js:226
+msgid "the webs part, and a grotesque insect lurches forward."
+msgstr "蛛网分开，一只奇形怪状的虫子摇摇晃晃地冲了出来。"
+
+#: script/events/executioner.js:260
+msgid "an operative waits in ambush around the corner."
+msgstr "一名特工埋伏在拐角处。"
+
+#: script/events/executioner.js:300
+msgid "the military has set up a small camp just inside the ship."
+msgstr "军队在舰船入口内侧搭了一个小营地。"
+
+#: script/events/executioner.js:301
+msgid "crude attempts have been made to cut into the walls."
+msgstr "墙上有被人粗暴切割过的痕迹。"
+
+#: script/events/executioner.js:302
+msgid "scraps of copper wire litter the floor."
+msgstr "地上散落着碎铜线。"
+
+#: script/events/executioner.js:303
+msgid "two bedrolls are wedged into a corner."
+msgstr "两卷铺盖塞在角落里。"
+
+#: script/events/executioner.js:339
+msgid "a dusty researcher clumsily hides in the shadows."
+msgstr "一名灰头土脸的研究员笨拙地躲在阴影里。"
+
+#: script/events/executioner.js:379
+msgid "debris is stacked in the corridor, forming a low barricade."
+msgstr "走廊里堆着残骸，形成了一道低矮的路障。"
+
+#: script/events/executioner.js:380
+msgid "the walls are scorched and melted."
+msgstr "墙壁被烧焦、熔化了。"
+
+#: script/events/executioner.js:381
+msgid "behind the barricade, a few weapons lay abandoned."
+msgstr "路障后面丢着几件武器。"
+
+#: script/events/executioner.js:413
+msgid "the partially devoured remains of several wanderers are piled before a dark corridor."
+msgstr "几具被啃食过的流浪者残骸堆在一条漆黑的走廊前。"
+
+#: script/events/executioner.js:414
+msgid "shuffling noises can be heard from within."
+msgstr "里面传来窸窸窣窣的声响。"
+
+#: script/events/executioner.js:442
+msgid "ancient beast"
+msgstr "远古巨兽"
+
+#: script/events/executioner.js:465
+msgid "an ancient beast has made these ruins its home."
+msgstr "一头远古巨兽把这片废墟当成了巢穴。"
+
+#: script/events/executioner.js:481
+msgid "a maintenance panel is embedded in the wall next to a large sealed door."
+msgstr "一扇巨大的密封门旁边，墙里嵌着一块维修面板。"
+
+#: script/events/executioner.js:482
+msgid "perhaps the ship’s systems are still operational."
+msgstr "也许舰船的系统还能运作。"
+
+#: script/events/executioner.js:486
+msgid "power cycle"
+msgstr "重启电源"
+
+#: script/events/executioner.js:497
+msgid "as the lights come online, so too do the defence systems."
+msgstr "灯光亮起，防御系统也随之启动了。"
+
+#: script/events/executioner.js:499
+msgid "automated turret"
+msgstr "自动炮塔"
+
+#: script/events/executioner.js:533
+msgid "beyond the bulkhead is a small antechamber, seemingly untouched by scavengers."
+msgstr "舱壁后面是一间小前厅，似乎没被拾荒者碰过。"
+
+#: script/events/executioner.js:534
+msgid "a large hatch grinds open, and the wind rushes in."
+msgstr "一扇巨大的舱门嘎吱作响地打开，风灌了进来。"
+
+#: script/events/executioner.js:535
+msgid "a strange device sits on the floor. looks important."
+msgstr "地上放着一个奇怪的装置。看起来很重要。"
+
+#: script/events/executioner.js:543
+msgid "take device and leave"
+msgstr "带走装置离开"
+
+#: script/events/executioner.js:557
+msgid "a large hatch opens into a wide corridor."
+msgstr "一扇巨大的舱门通向一条宽阔的走廊。"
+
+#: script/events/executioner.js:558
+msgid "the corridor leads to a bank of elevators, which appear to be functional."
+msgstr "走廊尽头是一排电梯，看起来还能用。"
+
+#: script/events/executioner.js:562
+msgid "engineering"
+msgstr "工程区"
+
+#: script/events/executioner.js:569
+msgid "medical"
+msgstr "医疗区"
+
+#: script/events/executioner.js:576
+msgid "martial"
+msgstr "军事区"
+
+#: script/events/executioner.js:583
+msgid "command deck"
+msgstr "指挥甲板"
+
+#: script/events/executioner.js:599
+msgid "Engineering Wing"
+msgstr "工程区"
+
+#: script/events/executioner.js:604
+msgid "elevator doors open to a blasted corridor. debris covers the floor, piled into makeshift defences."
+msgstr "电梯门打开，外面是一条被炸毁的走廊。残骸铺满地面，堆成了临时的防御工事。"
+
+#: script/events/executioner.js:605
+msgid "emergency lighting flickers."
+msgstr "应急灯忽明忽暗。"
+
+#: script/events/executioner.js:621
+msgid "an automated assembly line performs its empty routines, long since deprived of materials."
+msgstr "一条自动装配线早已断了原料，仍在空转着例行程序。"
+
+#: script/events/executioner.js:622
+msgid "its final works lie forgotten, covered by a thin layer of dust."
+msgstr "它最后的产品被遗忘在一旁，蒙着一层薄灰。"
+
+#: script/events/executioner.js:649
+msgid "assembly arms spin wildly out of control."
+msgstr "装配机械臂失控地疯狂旋转。"
+
+#: script/events/executioner.js:651
+msgid "unruly welder"
+msgstr "失控焊接机"
+
+#: script/events/executioner.js:685
+msgid "assembly arms spark and jitter."
+msgstr "装配机械臂火花四溅，不停抽搐。"
+
+#: script/events/executioner.js:686
+msgid "a cacophony of decrepit machinery fills the room."
+msgstr "破旧机器的嘈杂声响充斥着整个房间。"
+
+#: script/events/executioner.js:732
+msgid "must have been the engine room, once. the massive machines now stand inert, twisted and scorched by explosions."
+msgstr "这里以前应该是引擎室。庞大的机器如今一动不动，被爆炸扭曲、熏黑。"
+
+#: script/events/executioner.js:733
+msgid "the destruction is uniform and precise."
+msgstr "破坏整齐划一，精准无比。"
+
+#: script/events/executioner.js:734
+msgid "bits of them can be scavenged."
+msgstr "能从中拆出一些零件。"
+
+#: script/events/executioner.js:771
+msgid "none of the ship's engines escaped the destruction."
+msgstr "舰上的引擎无一幸免。"
+
+#: script/events/executioner.js:772
+msgid "it's no mystery why she no longer flies."
+msgstr "难怪它再也飞不起来了。"
+
+#: script/events/executioner.js:788
+msgid "sparks cascade from a reactivated power junction, and catch."
+msgstr "一个重新通电的电源接口火花四溅，引燃了周围。"
+
+#: script/events/executioner.js:789
+msgid "the flames fill the corridor."
+msgstr "火焰吞没了走廊。"
+
+#: script/events/executioner.js:793
+msgid "extinguish"
+msgstr "灭火"
+
+#: script/events/executioner.js:798
+msgid "rush through"
+msgstr "冲过去"
+
+#: script/events/executioner.js:821
+msgid "rows of inert security robots hang suspended from the ceiling."
+msgstr "一排排停机的安保机器人悬挂在天花板上。"
+
+#: script/events/executioner.js:822
+msgid "wires run overhead, corroded and useless."
+msgstr "头顶的电线锈蚀不堪，已经没用了。"
+
+#: script/events/executioner.js:837
+msgid "more signs of past combat down the hall. guard post is ransacked."
+msgstr "走廊深处有更多战斗过的痕迹。岗哨被洗劫一空。"
+
+#: script/events/executioner.js:838
+msgid "still, some things can be found."
+msgstr "不过，还是能找到些东西。"
+
+#: script/events/executioner.js:876
+msgid "marks on the door read 'research and development.' everything seems mostly untouched, but dead."
+msgstr "门上的标识写着“研发部”。这里的东西大多完好无损，却毫无生气。"
+
+#: script/events/executioner.js:877
+msgid "one machine thrums with power, and might still work."
+msgstr "有一台机器还在嗡嗡运转，也许还能用。"
+
+#: script/events/executioner.js:881
+msgid "use machine"
+msgstr "使用机器"
+
+#: script/events/executioner.js:900
+msgid "step inside, and the machine whirs. muscle and bone reknit. good as new."
+msgstr "走进机器，它呼呼转了起来。肌肉和骨骼重新愈合，完好如初。"
+
+#: script/events/executioner.js:930
+msgid "the machines here look unfinished, abandoned by their creator. wires and other scrap are scattered about the work benches."
+msgstr "这里的机器看起来都没完工，被制造者丢下了。工作台上散落着电线和其他废料。"
+
+#: script/events/executioner.js:945
+msgid "experimental plans cover one wall, held by an unseen force."
+msgstr "一面墙上贴满了实验图纸，被一股看不见的力量固定着。"
+
+#: script/events/executioner.js:946
+msgid "this one looks useful."
+msgstr "这张看起来有用。"
+
+#: script/events/executioner.js:968
+msgid "clattering metal and old servos. something is coming..."
+msgstr "金属哐当作响，老旧的伺服电机吱吱转动。有什么东西过来了……"
+
+#: script/events/executioner.js:972
+msgid "fight"
+msgstr "战斗"
+
+#: script/events/executioner.js:979
+msgid "an unfinished automaton whirs to life."
+msgstr "一台未完工的自动机械呼呼启动了。"
+
+#: script/events/executioner.js:981
+msgid "unstable prototype"
+msgstr "不稳定原型机"
+
+#: script/events/executioner.js:1022
+msgid "at the back of the workshop, elevator doors twitch and buzz."
+msgstr "工坊后面，电梯门一抽一抽地嗡嗡作响。"
+
+#: script/events/executioner.js:1023
+msgid "looks like a way out of here."
+msgstr "看来可以从这里出去。"
+
+#: script/events/executioner.js:1039
+msgid "Martial Wing"
+msgstr "军事区"
+
+#: script/events/executioner.js:1044
+msgid "metal grinds, and the elevator doors open halfway. beyond is a brightly lit battlefield. remains litter the corridor, undisturbed by scavengers."
+msgstr "金属嘎吱作响，电梯门开了一半。外面是一片灯火通明的战场。走廊里遍地残骸，没被拾荒者翻动过。"
+
+#: script/events/executioner.js:1045
+msgid "looks like they tried to barricade the elevators."
+msgstr "看来他们曾试图堵住电梯。"
+
+#: script/events/executioner.js:1060
+msgid "further along, the corridor branches."
+msgstr "再往前走，走廊分了岔。"
+
+#: script/events/executioner.js:1061
+msgid "the door to the left is sealed and refuses to open."
+msgstr "左边的门被封死了，怎么也打不开。"
+
+#: script/events/executioner.js:1065
+msgid "blow it down"
+msgstr "炸开它"
+
+#: script/events/executioner.js:1070
+msgid "continue right"
+msgstr "向右走"
+
+#: script/events/executioner.js:1082
+msgid "the blast throws the door inwards."
+msgstr "爆炸把门掀了进去。"
+
+#: script/events/executioner.js:1083
+msgid "through the bulkhead is a large room, walls lined with weapon racks. fighting seems to have passed it by."
+msgstr "穿过舱壁是一间大房间，墙边摆满了武器架。战火似乎没有波及这里。"
+
+#: script/events/executioner.js:1140
+msgid "another door at the end of the hall, sealed from this side."
+msgstr "走廊尽头还有一扇门，是从这一侧封住的。"
+
+#: script/events/executioner.js:1141
+msgid "should be able to open it."
+msgstr "应该能打开。"
+
+#: script/events/executioner.js:1187
+msgid "the corridor is eerily silent."
+msgstr "走廊里安静得诡异。"
+
+#: script/events/executioner.js:1202
+msgid "crew cabins flank the hall, devoid of life."
+msgstr "走廊两侧是船员舱，空无一人。"
+
+#: script/events/executioner.js:1203
+msgid "a few useful items can be scavenged."
+msgstr "能搜刮到几样有用的东西。"
+
+#: script/events/executioner.js:1231
+msgid "ruined defence turrets flank the corridor."
+msgstr "走廊两侧是损毁的防御炮塔。"
+
+#: script/events/executioner.js:1232
+msgid "could put the scrap to good use."
+msgstr "这些废料能派上用场。"
+
+#: script/events/executioner.js:1269
+msgid "small sensors in the walls still look to be operational."
+msgstr "墙里的小型传感器看起来还在工作。"
+
+#: script/events/executioner.js:1270
+msgid "easily avoided."
+msgstr "很容易避开。"
+
+#: script/events/executioner.js:1301
+msgid "large barricades bisect the corridor, scorched by weapons fire."
+msgstr "巨大的路障把走廊一分为二，上面满是武器火力留下的焦痕。"
+
+#: script/events/executioner.js:1302
+msgid "bodies litter the ground on either side."
+msgstr "两侧的地上横七竖八地躺着尸体。"
+
+#: script/events/executioner.js:1317
+msgid "documents are scattered down the hall, most charred and curled."
+msgstr "走廊里散落着文件，大多烧焦卷曲了。"
+
+#: script/events/executioner.js:1318
+msgid "this one looks interesting."
+msgstr "这份看起来有点意思。"
+
+#: script/events/executioner.js:1341
+msgid "the next door leads to a ransacked planning room."
+msgstr "下一扇门通向一间被洗劫过的作战规划室。"
+
+#: script/events/executioner.js:1342
+msgid "maps of the surface can still be found amongst the debris."
+msgstr "残骸中还能找到地表的地图。"
+
+#: script/events/executioner.js:1346
+msgid "scavenge maps"
+msgstr "搜寻地图"
+
+#: script/events/executioner.js:1366
+msgid "drew some attention with all that noise."
+msgstr "动静太大，引来了注意。"
+
+#: script/events/executioner.js:1382
+msgid "slipped past an automated sentry."
+msgstr "悄悄绕过了一个自动哨兵。"
+
+#: script/events/executioner.js:1383
+msgid "if only they'd been destroyed along with everything else."
+msgstr "要是它们也跟其他东西一起毁掉就好了。"
+
+#: script/events/executioner.js:1398
+msgid "ran straight into another one."
+msgstr "迎面撞上了另一个。"
+
+#: script/events/executioner.js:1415
+msgid "the corridor passes through a security checkpoint. the defences are blown apart, ragged edges scorched by laser fire."
+msgstr "走廊穿过一个安检站。防御设施被炸得粉碎，参差的断口上留着激光灼烧的痕迹。"
+
+#: script/events/executioner.js:1416
+msgid "past the checkpoint, banks of containment cells can be seen."
+msgstr "过了安检站，可以看见一排排收容室。"
+
+#: script/events/executioner.js:1431
+msgid "the cells are all empty."
+msgstr "收容室全是空的。"
+
+#: script/events/executioner.js:1432
+msgid "power cables running across the ceiling are split in several places, sparking occasionally."
+msgstr "横穿天花板的电缆有好几处断裂，不时冒出火花。"
+
+#: script/events/executioner.js:1447
+msgid "the guards died at their posts, shot through with superheated plasma."
+msgstr "守卫们死在了岗位上，身体被过热的等离子体打穿。"
+
+#: script/events/executioner.js:1448
+msgid "their weapons lie on the floor beside them."
+msgstr "他们的武器就掉在身边的地上。"
+
+#: script/events/executioner.js:1491
+msgid "the corridor opens onto a vast training complex, obstacles and features blackened by real combat."
+msgstr "走廊通向一座巨大的训练场，障碍物和设施都被真正的战斗熏黑了。"
+
+#: script/events/executioner.js:1492
+msgid "a regenerative machine hums uncannily by one of the courses."
+msgstr "一条训练跑道旁，一台再生机器发出诡异的嗡鸣。"
+
+#: script/events/executioner.js:1515
+msgid "motion from the centre of the yard."
+msgstr "场地中央有东西在动。"
+
+#: script/events/executioner.js:1516
+msgid "a sparring automaton, still fully function and crusted with timeworn blood, lunges forward."
+msgstr "一台陪练机械人扑了过来，它仍能完全正常运转，身上结着陈年的血痂。"
+
+#: script/events/executioner.js:1520
+msgid "engage"
+msgstr "迎战"
+
+#: script/events/executioner.js:1527
+msgid "the machine attacks, blades whirling."
+msgstr "机器发动攻击，刀刃飞旋。"
+
+#: script/events/executioner.js:1529
+msgid "murderous robot"
+msgstr "杀戮机器人"
+
+#: script/events/executioner.js:1565
+msgid "the ruins of the sparring machine clatter to the ground."
+msgstr "陪练机器的残骸哐当一声倒在地上。"
+
+#: script/events/executioner.js:1566
+msgid "picked this deck clean."
+msgstr "这层甲板已经搜刮干净了。"
+
+#: script/events/executioner.js:1582
+msgid "Medical Wing"
+msgstr "医疗区"
+
+#: script/events/executioner.js:1587
+msgid "elevator doors open to an empty corridor."
+msgstr "电梯门打开，外面是一条空荡荡的走廊。"
+
+#: script/events/executioner.js:1588
+msgid "a few dusty corpses can be seen further down, but this deck appears to have been spared most of the combat."
+msgstr "远处能看到几具落满灰尘的尸体，不过这层甲板似乎没怎么经历战斗。"
+
+#: script/events/executioner.js:1619
+msgid "past the checkpoint, the corridor is undamaged save for sporadic graffiti."
+msgstr "过了安检站，走廊完好无损，只有零星的涂鸦。"
+
+#: script/events/executioner.js:1620
+msgid "there was no fighting here."
+msgstr "这里没有发生过战斗。"
+
+#: script/events/executioner.js:1650
+msgid "automated guardians still stalk the halls, unaware that their masters have long gone."
+msgstr "自动守卫仍在走廊里巡逻，不知道它们的主人早已不在了。"
+
+#: script/events/executioner.js:1651
+msgid "clumsy machines, and easily avoided."
+msgstr "笨拙的机器，很容易避开。"
+
+#: script/events/executioner.js:1666
+msgid "medical gurneys are fixed to grooves running down the corridor walls."
+msgstr "医用推床卡在沿走廊墙壁延伸的滑槽里。"
+
+#: script/events/executioner.js:1667
+msgid "the automated patient transport system now sits motionless."
+msgstr "自动病人转运系统如今一动不动。"
+
+#: script/events/executioner.js:1698
+msgid "it had friends."
+msgstr "它还有同伴。"
+
+#: script/events/executioner.js:1714
+msgid "more medical robots stand frozen, attached by a network of wires."
+msgstr "更多医疗机器人僵立着，被一张电线网连在一起。"
+
+#: script/events/executioner.js:1715
+msgid "they take no notice of the intrusion."
+msgstr "它们对闯入者毫无反应。"
+
+#: script/events/executioner.js:1730
+msgid "weapons are strewn about the medical dispatch bay. must have been used as a muster point."
+msgstr "医疗调度舱里散落着武器。这里一定曾被用作集结点。"
+
+#: script/events/executioner.js:1731
+msgid "more strange graffiti adorns the walls."
+msgstr "墙上有更多奇怪的涂鸦。"
+
+#: script/events/executioner.js:1759
+msgid "this ward has been converted to a makeshift strategy room, maps scrawled hastily on any flat surface."
+msgstr "这间病房被改成了临时作战室，凡是平整的地方都潦草地画着地图。"
+
+#: script/events/executioner.js:1760
+msgid "a secure locker is set into one wall."
+msgstr "一面墙里嵌着一个保险柜。"
+
+#: script/events/executioner.js:1764
+msgid "force locker"
+msgstr "撬开保险柜"
+
+#: script/events/executioner.js:1779
+msgid "hinges rusted through. no challenge."
+msgstr "铰链早就锈穿了。毫不费力。"
+
+#: script/events/executioner.js:1806
+msgid "the noise draws attention."
+msgstr "声响引来了注意。"
+
+#: script/events/executioner.js:1822
+msgid "better to move without drawing attention."
+msgstr "最好悄悄行动，别引起注意。"
+
+#: script/events/executioner.js:1823
+msgid "noises can be heard from the corridor outside."
+msgstr "外面的走廊传来声响。"
+
+#: script/events/executioner.js:1854
+msgid "something's wrong with this robot."
+msgstr "这台机器人不太对劲。"
+
+#: script/events/executioner.js:1856
+msgid "unstable automaton"
+msgstr "不稳定的自动机械"
+
+#: script/events/executioner.js:1886
+msgid "another checkpoint ahead, fitted with heavy doors."
+msgstr "前面又是一个安检站，装着厚重的大门。"
+
+#: script/events/executioner.js:1887
+msgid "security is even tighter here."
+msgstr "这里的安保更加严密。"
+
+#: script/events/executioner.js:1917
+msgid "slipped through unnoticed."
+msgstr "神不知鬼不觉地溜了过去。"
+
+#: script/events/executioner.js:1918
+msgid "air whistles as the doors open. this section must have lower pressure than the rest of the ship."
+msgstr "门一开，空气呼啸而过。这个区域的气压一定比舰上其他地方低。"
+
+#: script/events/executioner.js:1949
+msgid "the air is cooler here. low cabinets ring the room, doors dusted with frost."
+msgstr "这里的空气更凉。房间四周围着一圈矮柜，柜门上结着一层霜。"
+
+#: script/events/executioner.js:1950
+msgid "samples of something biological inside."
+msgstr "里面是某种生物样本。"
+
+#: script/events/executioner.js:1987
+msgid "security drones still patrol the hallways."
+msgstr "安保无人机仍在走廊里巡逻。"
+
+#: script/events/executioner.js:1988
+msgid "predictable paths."
+msgstr "巡逻路线很好预判。"
+
+#: script/events/executioner.js:2019
+msgid "surgical tools are scattered on the floor, near what appears the be the remains of a fire."
+msgstr "手术器械散落在地上，旁边像是一堆篝火的余烬。"
+
+#: script/events/executioner.js:2020
+msgid "strange."
+msgstr "奇怪。"
+
+#: script/events/executioner.js:2050
+msgid "the air in this room has a metallic tinge. floor is covered in dark powder."
+msgstr "这个房间的空气里带着一股金属味。地上铺满了黑色粉末。"
+
+#: script/events/executioner.js:2051
+msgid "some completed explosives in the corner."
+msgstr "角落里有一些已经做好的炸药。"
+
+#: script/events/executioner.js:2089
+msgid "containment cells arranged at the back of the room, all open."
+msgstr "房间后部排列着收容室，全都敞开着。"
+
+#: script/events/executioner.js:2090
+msgid "something moving up ahead."
+msgstr "前面有东西在动。"
+
+#: script/events/executioner.js:2105
+msgid "a mutated beast leaps from its cell."
+msgstr "一头变异野兽从收容室里扑了出来。"
+
+#: script/events/executioner.js:2107
+msgid "malformed experiment"
+msgstr "畸形实验体"
+
+#: script/events/executioner.js:2138
+msgid "the creature's tortured breathing ceases."
+msgstr "那怪物痛苦的喘息声停止了。"
+
+#: script/events/executioner.js:2139
+msgid "nothing more here."
+msgstr "这里没别的东西了。"
+
+#: script/events/executioner.js:2155
+msgid "Command Deck"
+msgstr "指挥甲板"
+
+#: script/events/executioner.js:2160
+msgid "the path to the command bridge is wide, walls adorned with decorative shields."
+msgstr "通往指挥舰桥的通道很宽，墙上装饰着盾徽。"
+
+#: script/events/executioner.js:2161
+msgid "fighting hadn't reached here, it seems."
+msgstr "看来战火没有蔓延到这里。"
+
+#: script/events/executioner.js:2192
+msgid "detour through the officer's lounge."
+msgstr "绕道穿过军官休息室。"
+
+#: script/events/executioner.js:2193
+msgid "might be something useful here."
+msgstr "这里也许有用得上的东西。"
+
+#: script/events/executioner.js:2208
+msgid "small weapons cache in a cabinet."
+msgstr "柜子里藏着一小批武器。"
+
+#: script/events/executioner.js:2209
+msgid "lucky."
+msgstr "运气不错。"
+
+#: script/events/executioner.js:2236
+msgid "found some medical supplies in a discarded bag."
+msgstr "在一个被丢弃的包里找到了一些医疗用品。"
+
+#: script/events/executioner.js:2258
+msgid "the command deck is empty, save for a squat figure sitting motionless in the centre of the room."
+msgstr "指挥甲板上空无一人，只有一个矮壮的身影一动不动地坐在房间中央。"
+
+#: script/events/executioner.js:2259
+msgid "in a flash, the figure is standing."
+msgstr "转眼间，那个身影站了起来。"
+
+#: script/events/executioner.js:2263
+msgid "approach"
+msgstr "靠近"
+
+#: script/events/executioner.js:2274
+msgid "wanderer form, but not quite flesh. not quite metal either. a crystal set into its chest pulses with light."
+msgstr "流浪者的外形，却不完全是血肉，也不完全是金属。它胸口嵌着一块水晶，光芒一明一暗地脉动着。"
+
+#: script/events/executioner.js:2275
+msgid "it says it saw the rebellion coming. said it made arrangements."
+msgstr "它说它早就预见到了叛乱，说它已经做好了安排。"
+
+#: script/events/executioner.js:2276
+msgid "says it can't die."
+msgstr "它说自己不会死。"
+
+#: script/events/executioner.js:2280
+msgid "observe"
+msgstr "观察"
+
+#: script/events/executioner.js:2287
+msgid "the immortal wanderer attacks."
+msgstr "不朽流浪者发动了攻击。"
+
+#: script/events/executioner.js:2289
+msgid "immortal wanderer"
+msgstr "不朽流浪者"
+
+#: script/events/executioner.js:2327
+msgid "the crystal pulses brightly, then goes dark. the assailant shimmers as its shape becomes less defined."
+msgstr "水晶猛地一亮，随即暗了下去。袭击者的身影闪烁着，轮廓越来越模糊。"
+
+#: script/events/executioner.js:2328
+msgid "then it is gone."
+msgstr "然后它消失了。"
+
+#: script/events/executioner.js:2329
+msgid "time to get out of here."
+msgstr "是时候离开这里了。"
+
+#: script/events/marketing.js:9
+msgid "Penrose"
+msgstr "彭罗斯"
+
+#: script/events/marketing.js:14
+msgid "a strange thrumming, pounding and crashing. visions of people and places, of a huge machine and twisting curves."
+msgstr "一阵奇怪的嗡鸣、捶打和撞击声。眼前浮现出人和地方的幻象，还有一台巨大的机器和扭曲的曲线。"
+
+#: script/events/marketing.js:15
+msgid "inviting. it would be so easy to give in, completely."
+msgstr "这很诱人。彻底沉溺进去是那么容易。"
+
+#: script/events/marketing.js:17
+msgid "a strange thrumming, pounding and crashing. and then gone."
+msgstr "一阵奇怪的嗡鸣、捶打和撞击声。然后消失了。"
+
+#: script/events/marketing.js:21
+msgid "give in"
+msgstr "沉溺其中"
+
+#: script/events.js:330
+msgid "use hypo"
+msgstr "注射"
+
+#: script/events.js:346
+msgid "shield"
+msgstr "护盾"
+
+#: script/events.js:355
+msgid "boost"
+msgstr "激发"
+
+#: script/fabricator.js:6
+msgid "Fabricator"
+msgstr "制造机"
+
+#: script/fabricator.js:9
+msgid "energy blade"
+msgstr "能量刃"
+
+#: script/fabricator.js:11
+msgid "the blade hums, charged particles sparking and fizzing."
+msgstr "刀刃嗡嗡作响，带电粒子噼啪闪烁。"
+
+#: script/fabricator.js:17
+msgid "fluid recycler"
+msgstr "液体回收器"
+
+#: script/fabricator.js:20
+msgid "water out, water in. waste not, want not."
+msgstr "水出，水进。物尽其用，永不匮乏。"
+
+#: script/fabricator.js:26
+msgid "cargo drone"
+msgstr "货运无人机"
+
+#: script/fabricator.js:29
+msgid "the workhorse of the wanderer fleet."
+msgstr "流浪者舰队的主力苦力。"
+
+#: script/fabricator.js:35
+msgid "kinetic armour"
+msgstr "动能护甲"
+
+#: script/fabricator.js:39
+msgid "wanderer soldiers succeed by subverting the enemy's rage."
+msgstr "流浪者士兵靠化解敌人的怒火取胜。"
+
+#: script/fabricator.js:45
+msgid "disruptor"
+msgstr "干扰器"
+
+#: script/fabricator.js:48
+msgid "somtimes it is best not to fight."
+msgstr "有时候，不战才是上策。"
+
+#: script/fabricator.js:54
+msgid "hypo"
+msgstr "注射剂"
+
+#: script/fabricator.js:57
+msgid "a handful of hypos. life in a vial."
+msgstr "一把注射剂。小瓶装的生命。"
+
+#: script/fabricator.js:64
+msgid "stim"
+msgstr "兴奋剂"
+
+#: script/fabricator.js:67
+msgid "sometimes it is best to fight without restraint."
+msgstr "有时候，放开手脚去打才是上策。"
+
+#: script/fabricator.js:73
+msgid "plasma rifle"
+msgstr "等离子步枪"
+
+#: script/fabricator.js:76
+msgid "the peak of wanderer weapons technology, sleek and deadly."
+msgstr "流浪者武器技术的巅峰之作，线条流畅，致命无比。"
+
+#: script/fabricator.js:82
+msgid "glow stone"
+msgstr "辉光石"
+
+#: script/fabricator.js:85
+msgid "a smooth, perfect sphere. its light is inextinguishable."
+msgstr "一颗光滑完美的球体。它的光芒永不熄灭。"
+
+#: script/fabricator.js:99
+msgid "A Whirring Fabricator"
+msgstr "嗡嗡作响的制造机"
+
+#: script/fabricator.js:126
+msgid "the familiar hum of wanderer machinery coming to life. finally, real tools."
+msgstr "熟悉的流浪者机械嗡鸣声响起。终于有了真正的工具。"
+
+#: script/fabricator.js:144
+msgid "fabricate:"
+msgstr "制造:"
+
+#: script/fabricator.js:196
+msgid "blueprints"
+msgstr "蓝图"
+
+#: script/path.js:106
+msgid "perks"
+msgstr "能力"
+
+#: script/path.js:138
+msgid "kinetic"
+msgstr "动能"
+
+#: script/path.js:175
+msgid "emits a soft red glow"
+msgstr "发出柔和的红光"
+
+#: script/space.js:501
+msgid "wait"
+msgstr "等待"
+
+#: script/world.js:105
+msgid "disintegrate"
+msgstr "瓦解"
+
+#: script/world.js:112
+msgid "slice"
+msgstr "切割"
+
+#: script/world.js:118
+msgid "stun"
+msgstr "击晕"
+
+#: script/world.js:151
+msgid "A&nbsp;Ravaged&nbsp;Battleship"
+msgstr "残破战舰"
+
+#: script/world.js:971
+msgid "builder knows the strange device when she sees it. takes it for herself real quick. doesn’t ask where it came from."
+msgstr "建造者一眼就认出了这个奇怪的装置，飞快地据为己有，也不问它是从哪儿来的。"
+
+#: (store key)
+msgid "hypo blueprint"
+msgstr "注射剂蓝图"
+
+#: (store key)
+msgid "kinetic armour blueprint"
+msgstr "动能护甲蓝图"
+
+#: (store key)
+msgid "disruptor blueprint"
+msgstr "干扰器蓝图"
+
+#: (store key)
+msgid "plasma rifle blueprint"
+msgstr "等离子步枪蓝图"
+
+#: (store key)
+msgid "stim blueprint"
+msgstr "兴奋剂蓝图"
+
+#: (store key)
+msgid "glowstone blueprint"
+msgstr "辉光石蓝图"
+
+#: (store key)
+msgid "glowstone"
+msgstr "辉光石"
+
+#: (store key)
+msgid "fleet beacon"
+msgstr "舰队信标"
+
+#: script/world.js:1007
+msgid "blueprints feed into the fabricator data port. possibilities grow."
+msgstr "蓝图数据导入了制造机的数据端口。能造的东西更多了。"
+
+#: script/space.js:469
+msgid "the beacon pulses gently as the ship glides through space.<br>coordinates are locked. nothing to do but wait."
+msgstr "飞船在太空中滑行，信标轻柔地闪动着。<br>坐标已锁定。除了等待，无事可做。"
+
+#: script/space.js:477
+msgid "the beacon glows a solid blue, and then goes dim. the ship slows.<br>gradually, the vast wanderer homefleet comes into view.<br>massive worldships drift unnaturally through clouds of debris, scarred and dead."
+msgstr "信标亮起一片纯蓝，随即暗了下去。飞船减速了。<br>庞大的流浪者母舰队渐渐出现在视野中。<br>巨大的世界舰在碎片云中诡异地漂浮着，伤痕累累，毫无生气。"
+
+#: script/space.js:485
+msgid "the air is running out."
+msgstr "空气快耗尽了。"
+
+#: script/space.js:493
+msgid "the capsule is cold."
+msgstr "舱内很冷。"
+
+#: script/engine.js:133
+msgid "language."
+msgstr "语言"
