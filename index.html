@@ -16,12 +16,8 @@
 	<meta itemprop="name" property="og:title" content="A Dark Room" />
 	<link rel="shortcut icon" href="favicon.ico" />
 	<link rel="image_src" href="img/adr.png" />
-	<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.10.1/jquery.min.js"></script>
-	<script>
-		if(!window.jQuery) {
-			document.write('<script src="lib/jquery.min.js"><\/script>')
-		}
-	</script>
+	<!-- use the bundled jQuery (same version) so the page loads without Google CDN access -->
+	<script src="lib/jquery.min.js"></script>
 	<script src="lib/jquery.color-2.1.2.min.js"></script>
 	<script src="lib/jquery.event.move.js"></script>
 	<script src="lib/jquery.event.swipe.js"></script>
@@ -38,6 +34,10 @@
 			try {
 				lang = localStorage.lang;
 			} catch(e) {}
+		}
+		// default to Simplified Chinese when no language was chosen
+		if(!lang){
+			lang = 'zh_cn';
 		}
 		// if a language different than english requested, load all translations
 		if(lang && lang != 'en'){
